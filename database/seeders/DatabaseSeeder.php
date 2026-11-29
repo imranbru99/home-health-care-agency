@@ -242,5 +242,7 @@ Staff: visit notes and appointments."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
